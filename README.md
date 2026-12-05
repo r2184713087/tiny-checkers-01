@@ -10,10 +10,10 @@ Entry for the make.fun bounty [The strongest checkers engine in 4 KB of Python, 
 8x8 English draughts engine that plays the house ladder through the env at
 `MAKEFUN_ENV_URL`: bitboard move generation (compulsory captures,
 multi-jumps, crowning ends the move), negamax alpha-beta with a
-transposition table, capture quiescence and iterative deepening under a
-fixed 12,000-node budget per move — never a clock, so every replay plays
-the same moves. Evaluation is material (man 100, king 175) plus
-advancement and king-centrality terms.
+transposition table, history heuristic, capture quiescence and iterative
+deepening under a fixed 16,000-node budget per move — never a clock, so
+every replay plays the same moves. Evaluation is material (man 100,
+king 200) plus advancement, king-centrality and back-rank terms.
 
 ## How to run
 
