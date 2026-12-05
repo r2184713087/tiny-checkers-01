@@ -6,7 +6,7 @@ Entry for the make.fun bounty [The strongest checkers engine in 4 KB of Python, 
 
 ## What it is
 
-`main.py` (3,899 bytes, Python 3.13 standard library only) is a complete
+`main.py` (3,890 bytes, Python 3.13 standard library only) is a complete
 8x8 English draughts engine that plays the house ladder through the env at
 `MAKEFUN_ENV_URL`: bitboard move generation (compulsory captures,
 multi-jumps, crowning ends the move), negamax alpha-beta with a
